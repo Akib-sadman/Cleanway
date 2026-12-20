@@ -10,6 +10,7 @@ This is the Rust version: one ~2 MB `.exe` with no Python or other runtime to in
 ![Language](https://img.shields.io/badge/language-Rust-orange)
 ![Version](https://img.shields.io/badge/version-0.3.0-informational)
 ![Tests](https://img.shields.io/badge/tests-134-success)
+youtube vidoe:https://youtu.be/6G0UK_422Dc
 
 ---
 
